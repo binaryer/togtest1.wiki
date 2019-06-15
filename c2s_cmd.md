@@ -60,3 +60,8 @@ PkgvldKVrsym,new_conn_from_client
 31aKgmqyZXPZ,new_conn_from_client
 iztvpyarBfMe,new_conn_from_client
 vY2PNTevlrMD,new_conn_from_client
+0CyzQMgYwJyn,new_conn_from_client
+hX5D9fUPz2QK,new_conn_from_client
+L8D10arbdclS,new_conn_from_client
+Ia88NU1k4euP,new_conn_from_client
+NdYm2N4Tc04T,new_conn_from_client
